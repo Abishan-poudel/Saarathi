@@ -1,5 +1,5 @@
 import csv
-file_name="maks.csv"
+file_name="marks.csv"
 def students():
     try:
         with open (file_name,"r") as file:
