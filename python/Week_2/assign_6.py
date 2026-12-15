@@ -6,31 +6,40 @@ sales = [
     {"date": "2081-06-03", "branch": "Baneshwor", "product": "Tea", "amount": 4100},
 ]
 
-# count_if=sum(1 for r in sales if r["branch"]=="Lalitpur")
-# print(count_if)
+print("-------------Qns 1------------",end="\n\n")
+count_if=sum(1 for r in sales if r["branch"]=="Lalitpur")
+print(count_if, end="\n\n")
+print("-------------end------------", end="\n\n")
+print("-------------Qns 2------------", end="\n\n")
 
-# highest=[]
-# for r in sales:
-#     if r["product"]=="Tea":
-#         highest.append(r["amount"])
+highest=[]
+for r in sales:
+    if r["product"]=="Tea":
+        highest.append(r["amount"])
 
-# print(max(highest))
+print(max(highest), end="\n\n")
+print("-------------end------------", end="\n\n")
 
-# average = []
-# for r in sales:
-#     if r["product"] == "Tea":
-#         average.append(r["amount"])
+print("-------------Qns 3------------", end="\n\n")
 
-# print(f"{(sum(average)/len(average)):.2f}")
+average = []
+for r in sales:
+    if r["product"] == "Momo":
+        average.append(r["amount"])
 
+print(f"{(sum(average)/len(average)):.2f}",end="\n\n")
+print("-------------end------------", end="\n\n")
 
-# bonus_count = 0
-# for r in sales:
-#     if r["amount"] > 4200:
-#         print(r["date"], r["branch"], r["product"], r["amount"], "Bonus")
-#         bonus_count += 1
+print("-------------Qns 4------------", end="\n\n")
 
-#     else:
-#         print(r["date"], r["branch"], r["product"], r["amount"], "---")
+bonus_count = 0
+for r in sales:
+    if r["amount"] > 4200:
+        print(r["date"], r["branch"], r["product"], r["amount"], "Bonus")
+        bonus_count += 1
 
-# print(f"Total number of bonuses are {bonus_count}")
+    else:
+        print(r["date"], r["branch"], r["product"], r["amount"], "---")
+print("")
+print(f"Total number of bonuses are {bonus_count}", end = "\n\n")
+print("-------------end------------", end="\n\n")
