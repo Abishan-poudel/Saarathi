@@ -1,3 +1,4 @@
+"""week 2 day 1 page 27 assignment"""
 # square = [n**2 for n in range(1, 11)]
 # print(square)
 
@@ -5,6 +6,15 @@
 # upper=[r.upper() for r in names if r]
 # print(upper)
 
+# prices = [300, 650, 900, 120]
+# updated_price = [r * 0.9 if r > 500 else r for r in prices]
+# print(updated_price)
+
+# items = ["tea", "momo", "lassi"]
+# items_len = {k.strip(): len(k.strip()) for k in items if k}
+# print(items_len)
+
+"""week 2 day 1 page 41 assignment"""
 # import os
 # days = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"]
 # sales = [2500, 3600, 9588, 2477, 6581, 3025, 2587]
