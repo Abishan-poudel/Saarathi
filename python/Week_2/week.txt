@@ -1,0 +1,8 @@
+Day amount 
+Sun 2500
+Mon 3600
+Tue 9588
+Wed 2477
+Thu 6581
+Fri 3025
+Sat 2587
