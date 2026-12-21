@@ -57,7 +57,7 @@ report = Path("reports")
 report.mkdir(parents=True, exist_ok=True)
 Reports = root / "reports"
 Summary = Reports / "summary.csv"
-with open(Summary, "w", encoding="utf-8") as f:
+with open(Summary, "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=["File", "Rows", "Total Revenue"])
     w.writeheader()
     w.writerows(summary)
