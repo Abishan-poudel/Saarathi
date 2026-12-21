@@ -17,7 +17,7 @@ with open("sales_log.txt", "r", encoding="utf-8") as f:
     f.readline()
     for row in f:
         d, i, p = row.strip().split(",")
-        sales[i] = int(p)
+        sales[i.strip().title()] = int(p.strip())
 top = sorted(sales, key=lambda item: sales[item], reverse=True)
 total = sum(sales.values())
 print(f"Total number of sales is {len(sales)}")
