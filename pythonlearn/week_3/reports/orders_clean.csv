@@ -1,0 +1,13 @@
+order_id,date,branch,item,qty,price,payment
+1001,2026-08-17,Baneshwor,Chicken Momo,3,180,Khalti
+1002,2026-08-17,Bhaktapur,Chowmein,4,140,Cash
+1003,2026-08-17,Lalitpur,Chowmein,1,140,Khalti
+1004,2026-08-17,Lalitpur,Chowmein,5,140,Khalti
+1005,2026-08-18,Bhaktapur,Veg Momo,2,150,Cash
+1006,2026-08-18,Lalitpur,Veg Momo,4,150,Card
+1007,2026-08-18,Bhaktapur,Chowmein,5,140,Card
+1008,2026-08-19,Lalitpur,Chowmein,2,140,Cash
+1009,2026-08-19,Baneshwor,Veg Momo,6,150,Card
+1010,2026-08-20,Bhaktapur,Tea,2,30,Cash
+1011,2026-08-20,Bhaktapur,Veg Momo,5,150,Khalti
+1012,2026-08-20,Bhaktapur,Tea,6,30,eSewa

@@ -1,0 +1,7 @@
+step,rows,detail
+load raw,42,
+dedupe order_no,40,removed 2 exported-twice rows
+types + text,40,"4 amounts unreadable -> NaN, flagged"
+BS -> AD dates,40,0 unconvertible
+join segment,40,C03 duplicated in lookup; kept first record
+drop rows missing essentials,40,none removed
