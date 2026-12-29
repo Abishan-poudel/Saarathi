@@ -76,3 +76,6 @@ def write_summary(summary, path):
         writer = csv.writer(f)
         writer.writerow(["metric", "value"])
         writer.writerows(summary.items())
+
+
+print("")
