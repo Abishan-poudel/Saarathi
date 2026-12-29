@@ -1,0 +1,18 @@
+Order_Id,Customer_Name,Email,City,Order_Date,Product,Qty,Status,Unit_Price,Issues,Total
+1001,Asha Sharma,asha@example.com,Kathmandu,2026-05-01,Webcam,2,Delivered,2500.0,,5000.0
+1002,Bikash Thapa,bikash@example.com,Kathmandu,2026-01-05,Keyboard,1,Delivered,1200.0,,1200.0
+1003,Chandra Rai,chandra@example.com,Pokhara,2026-01-07,Webcam,1,Shipped,2500.0,,2500.0
+1007,Gita K.C.,gita@example.com,Kathmandu,2026-12-01,Monitor,1,Deliverd,1800.0,,1800.0
+1009,Isha   Lama,isha@example.com,Bhaktapur,2026-01-15,Webcam,200,Delivered,2500.0,,500000.0
+1010,Jeevan Shrestha,jeevan@example.com,Kathmandu,2026-01-15,Keyboard,2,Delivered,1200.0,,2400.0
+1012,Laxmi Yadav,laxmi@example.com,Janakpur,2026-01-19,Monitor,1,Delivered,1800.0,,1800.0
+1013,Asha Sharma,asha@example.com,Kathmandu,2026-01-20,Mouse,1,Delivered,600.0,,600.0
+1014,Manoj Karki,manoj@example.com,Dharan,2027-01-22,Webcam,1,Pending,2500.0,,2500.0
+1015,Nisha Tamang,nisha@example.com,Lalitpur,2026-01-23,Keyboard,3,Delivered,1200.0,,3600.0
+1016,Om Prakash,om@example.com,Pokhara,2026-01-25,Mouse,2,Pending,600.0,,1200.0
+1005,,esha@example.com,Lalitpur,2026-02-13,Monitor,1,Pending,1800.0,Customer name is missing.,0.0
+1004,Dipa Gurung,,Pokhara,2026-09-01,Mouse,3,Pending,600.0,Email is missing.,0.0
+1008,Hari Prasad Adhikari,hari@example,Butwal,,Mouse,2,Shipped,600.0,Order date is missing.,0.0
+1006,Firoj Ansari,firoj@example.com,Birgunj,2026-01-11,Keyboard,5,Cancelled,1200.0,Order id is duplicate.,0.0
+1006,Puja Bhandari,puja@example.com,Hetauda,2026-01-26,Webcam,1,Shipped,2500.0,Order id is duplicate.,0.0
+1011,Kiran Magar,kiran@@example.com,Biratnagar,2026-01-18,Mouse,,Shiped,600.0,Quantity is missing.,0.0
